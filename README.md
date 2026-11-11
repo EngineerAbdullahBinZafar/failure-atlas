@@ -214,50 +214,6 @@ test/test_atlas.py::test_export_markdown_summary PASSED                  [100%]
 
 ---
 
-<details>
-<summary>📋 Machine-Readable Metadata (Schema.org JSON-LD)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "SoftwareSourceCode",
-  "name": "failure-atlas",
-  "version": "1.0.0",
-  "description": "Research-grade failure taxonomy and post-mortem database for robotics, mechatronics, and safety-critical embedded systems with quantitative FMEA RPN, criticality analysis, and 5-state Markov chain reliability modeling.",
-  "author": {
-    "@type": "Person",
-    "name": "Engineer Abdullah Bin Zafar",
-    "email": "abz.king.1.9.2003@gmail.com",
-    "affiliation": {
-      "@type": "EducationalOrganization",
-      "name": "University of Engineering and Technology (UET) Lahore"
-    },
-    "sameAs": "https://github.com/EngineerAbdullahBinZafar"
-  },
-  "license": "https://opensource.org/licenses/MIT",
-  "codeRepository": "https://github.com/EngineerAbdullahBinZafar/failure-atlas",
-  "programmingLanguage": "Python",
-  "applicationCategory": "ReliabilityEngineeringDatabase",
-  "operatingSystem": "Cross-Platform",
-  "keywords": [
-    "failure-analysis",
-    "fmea",
-    "fmeca",
-    "rpn",
-    "robotics-safety",
-    "root-cause-analysis",
-    "markov-chains",
-    "reliability-engineering",
-    "mechatronics",
-    "embedded-systems"
-  ]
-}
-```
-
-</details>
-
----
-
 ## 👨‍💻 Author & Engineering Credits
 **Engineer Abdullah Bin Zafar**  
 *Mechatronics & Control Systems Engineer | UET Lahore*  
